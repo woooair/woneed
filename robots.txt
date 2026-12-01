@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://woneed.com/sitemap.xml
